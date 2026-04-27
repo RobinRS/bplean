@@ -19,18 +19,20 @@ export default defineConfig({
         Buffer: true
       }
     }),
-    nitro({ preset: "bun" }),
     devtools(),
     tailwindcss(),
     tanstackStart(),
     viteReact(),
+    nitro({
+      // Nitro options go here
+    }),
   ],
   optimizeDeps: {
     include: ["@abaplint/transpiler", "@abaplint/runtime", "@abaplint/core"],
-    exclude: ["@resvg/resvg-js", "satori", "@huggingface/transformers"],
+    exclude: ["@resvg/resvg-js", "satori", "@huggingface/transformers", "fsevents", "onnxruntime-node"],
   },
   ssr: {
-    external: ["@resvg/resvg-js", "satori", "@huggingface/transformers"],
+    external: ["@resvg/resvg-js", "satori", "@huggingface/transformers", "fsevents", "onnxruntime-node"],
     noExternal: [],
   },
 })
