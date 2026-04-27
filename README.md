@@ -1,4 +1,6 @@
 Welcome to your new TanStack Start app! 
+DB migrated, admin seeded: admin@abap-academy.dev / changeme123!
+
 
 # Getting Started
 

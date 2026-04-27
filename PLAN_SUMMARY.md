@@ -1,4 +1,4 @@
-# ABAP Academy — High-Level Summary
+# bplean — High-Level Summary
 
 ## What
 

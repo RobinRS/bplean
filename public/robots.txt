@@ -1,3 +1,10 @@
-# https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /api/
+Disallow: /dashboard
+Disallow: /author/
+Disallow: /signin
+Disallow: /signup
+Disallow: /reset-password
+
+Sitemap: https://bplean.com/api/sitemap

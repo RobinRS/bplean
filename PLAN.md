@@ -1,4 +1,4 @@
-# ABAP Academy — Implementation Plan
+# bplean — Implementation Plan
 
 ## Context
 
@@ -294,7 +294,7 @@ Each example has a "Run in Playground" button that pushes the code into the Open
 ## SAP Disclaimer (Footer — non-negotiable)
 
 ```
-"ABAP Academy is an independent, community-driven open-source project.
+"bplean is an independent, community-driven open-source project.
 It is not affiliated with, sponsored by, or endorsed by SAP SE or its subsidiaries.
 SAP and ABAP are registered trademarks of SAP SE."
 ```
